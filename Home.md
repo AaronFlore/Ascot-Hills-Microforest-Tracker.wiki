@@ -6,9 +6,9 @@ The Ascot App, also known as Ascot Hills Park - Microforest Survivability Tracke
 The Ascot App facilitates the tracking process of approximately 400 microforest trees within Ascot Hills Park. These trees are monitored for their survivability, aiding in sustainability research efforts within the park. One of the notable features of the app is its utilization of QR codes, which streamline the tracking process, enabling efficient data collection and analysis. Traditional data collection in ecology research is inefficient, error prone, and doesn't support multiple users' input collaboration. This app offers the solution to those obstacles.
 
 ### Features
-Utilization of QR codes: The app employs QR codes to streamline the tracking process, allowing volunteers and researchers to efficiently monitor the survivability of microforest trees.
-Real-time data collection: Ascot App enables real-time data collection, providing immediate insights into the health and condition of the trees.
-Scaled sustainability research: By facilitating data collection and analysis, the app enables scaled sustainability research within Ascot Hills Park, contributing to broader environmental conservation efforts.
+* Utilization of QR codes: The app employs QR codes to streamline the tracking process, allowing volunteers and researchers to efficiently monitor the survivability of microforest trees.
+* Real-time data collection: Ascot App enables real-time data collection, providing immediate insights into the health and condition of the trees.
+* Scaled sustainability research: By facilitating data collection and analysis, the app enables scaled sustainability research within Ascot Hills Park, contributing to broader environmental conservation efforts.
 
 ### Technology Stack
 The Ascot App is built using the following technologies:
