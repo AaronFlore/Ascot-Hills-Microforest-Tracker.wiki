@@ -26,5 +26,8 @@ The Ascot App is built using the following technologies:
 ### Availability
 The Ascot App was released in 2024 on the Apple App Store for free, and is being used by volunteers and researchers involved in sustainability efforts within Ascot Hills Park in Los Angeles.
 
+### Ascot Dashboard: Companion Web Application: 
+To complement the Ascot Mobile app, the Ascot Dashboard has been developed as a web-based companion application. Designed using Next.js and React, the dashboard provides an expansive view of the plant data collected through the mobile app, allowing for in-depth analysis and reporting.
+
 ### Development Team
 The development of the Ascot App was undertaken by a team of dedicated computer science students at Loyola Marymount University committed to environmental conservation and sustainability research.
