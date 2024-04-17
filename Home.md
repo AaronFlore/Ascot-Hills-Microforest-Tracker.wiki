@@ -18,7 +18,7 @@ The Ascot App is built using the following technologies:
 * JavaScript: The primary programming language used for developing the app.
 
 ### Planned Features and Project Roadmap
-* Implement user authentication to ensure secure access to the app's features
+* Implement a project management page to allow for data tracking in multiple plant survivability projects.
 * Introduce functionality for users to customize input forms based on specific data collection needs.
 * Develop an admin dashboard for overseeing and managing the data collected from the app.
 * Enable offline data collection capabilities to ensure functionality in areas with limited or no internet connectivity.
