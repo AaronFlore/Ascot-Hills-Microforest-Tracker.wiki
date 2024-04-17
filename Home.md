@@ -20,8 +20,7 @@ The Ascot App is built using the following technologies:
 ### Planned Features and Project Roadmap
 * Implement a project management page to allow for data tracking in multiple plant survivability projects.
 * Introduce functionality for users to customize input forms based on specific data collection needs.
-* Develop an admin dashboard for overseeing and managing the data collected from the app.
-* Enable offline data collection capabilities to ensure functionality in areas with limited or no internet connectivity.
+* Develop an admin dashboard feature for visualizing the data trends.
 
 ### Availability
 The Ascot App was released in 2024 on the Apple App Store for free, and is being used by volunteers and researchers involved in sustainability efforts within Ascot Hills Park in Los Angeles.
